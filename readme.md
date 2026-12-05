@@ -1,6 +1,10 @@
 # 通知：
 
-未来本项目会转移到Unity开发，地址：https://github.com/oceancx/CXEngineUnity
+AI时代，本项目也准备多方面发展了，会把一些感兴趣的技术整合进去，看看未来能不能演化出来一款属于自己的游戏。
+
+# Unity
+
+Unity工程，地址：https://github.com/oceancx/CXEngineUnity
 
 # 关于这个项目：
 
