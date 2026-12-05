@@ -26,6 +26,7 @@ res/data
 *.log
 .vscode/ipch
 dist/
+dist_debug/
 yzxy.cap
 arkit_server/
 assets/unpack/

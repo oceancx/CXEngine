@@ -17,7 +17,11 @@ end
 
 function init()
 	local dbg_port = command_arg_opt_int('dbg_port', 9400)
-    luadbg_listen(dbg_port)
+    -- luadbg_listen only exists when cxluax was started with -Debug;
+    -- a packaged dist runs without it, so the debugger is simply unavailable.
+    if luadbg_listen then
+        luadbg_listen(dbg_port)
+    end
     launcher_init()
     iw_init(800, 600)
     iw_set_font(vfs_get_workdir() .. '/assets/font/simsun.ttc', 14)

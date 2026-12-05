@@ -218,8 +218,9 @@ function init_scene_table()
     })
     local ret = {}
     for i, row in ipairs(tbl) do
-        if row.name == '' then break end
-        ret[row.ID] = row
+        if row.name ~= '' then
+            ret[row.ID] = row
+        end
     end
     return ret
 end
